@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rafath Ali Meer</title>
+  <meta name="description" content="Results-driven electrical engineer with experience in operations, logistics, and project management, skilled in AutoCAD, Bluebeam Revu, and MS Excel, with a str"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --navy:#1e293b;--navy-mid:#334155;--blue:#3b82f6;--blue-light:#eff6ff;
+      --text:#111827;--muted:#6b7280;--border:#e5e7eb;--bg:#f9fafb;--white:#ffffff;
+      --serif:'Georgia','Times New Roman',serif;
+      --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    }
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+
+    /* ── HEADER ── */
+    header{background:var(--navy);color:#fff;padding:2.75rem 0 2.25rem}
+    .header-inner{max-width:900px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;gap:2rem}
+    .avatar{width:72px;height:72px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.75rem;color:#fff;flex-shrink:0;letter-spacing:-1px;border:3px solid rgba(255,255,255,0.15)}
+    .header-text h1{font-family:var(--serif);font-size:2.25rem;font-weight:700;letter-spacing:-0.5px;line-height:1.1}
+    .header-text .role{font-size:1rem;color:#93c5fd;font-weight:500;margin:.35rem 0 1rem}
+    .contact-bar{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;list-style:none}
+    .contact-bar li{display:flex;align-items:center;gap:.3rem;font-size:.8rem;color:rgba(255,255,255,.7)}
+    .contact-bar a{color:#93c5fd;text-decoration:none}
+    .contact-bar a:hover{color:#fff}
+
+    /* ── LAYOUT ── */
+    .page{max-width:900px;margin:0 auto;padding:0 2rem 4rem;display:grid;grid-template-columns:1fr 260px;gap:2.5rem;align-items:start}
+
+    /* ── SECTION COMMON ── */
+    section{margin-bottom:2rem}
+    .sec-title{font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);border-bottom:2px solid var(--blue);padding-bottom:.35rem;margin-bottom:1.1rem}
+
+    /* ── SUMMARY ── */
+    .summary{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:1.1rem 1.25rem;font-size:.935rem;color:var(--navy-mid);line-height:1.75;margin-top:1.75rem}
+
+    /* ── EXPERIENCE ── */
+    .exp-list{display:flex;flex-direction:column;gap:1.6rem;margin-top:1.75rem}
+    .exp-item{position:relative;padding-left:1.25rem;border-left:2px solid var(--border)}
+    .exp-item::before{content:'';position:absolute;left:-5px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--blue);border:2px solid var(--white)}
+    .exp-header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.25rem}
+    .exp-role{font-weight:700;font-size:1rem;color:var(--navy)}
+    .exp-dates{font-size:.775rem;color:var(--muted);white-space:nowrap}
+    .exp-company{font-size:.875rem;color:var(--blue);font-weight:600;margin:.15rem 0 .6rem}
+    .exp-bullets{list-style:none}
+    .exp-bullets li{position:relative;padding-left:1rem;margin-bottom:.3rem;font-size:.875rem;color:#374151}
+    .exp-bullets li::before{content:'›';position:absolute;left:0;color:var(--blue);font-weight:700}
+
+    /* ── SIDEBAR ── */
+    .sidebar{padding-top:1.75rem}
+
+    /* ── SKILLS ── */
+    .skill-group{margin-bottom:1.1rem}
+    .skill-group-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.4rem}
+    .skill-tags{display:flex;flex-wrap:wrap;gap:.35rem}
+    .skill-tag{background:var(--blue-light);color:#1d4ed8;font-size:.75rem;font-weight:500;padding:.2rem .6rem;border-radius:999px;border:1px solid #bfdbfe}
+
+    /* ── EDUCATION ── */
+    .edu-item{margin-bottom:1rem;padding:1rem;background:var(--white);border:1px solid var(--border);border-radius:8px}
+    .edu-school{font-weight:700;font-size:.9rem;color:var(--navy)}
+    .edu-degree{font-size:.825rem;color:var(--blue);margin:.1rem 0}
+    .edu-meta{font-size:.775rem;color:var(--muted)}
+
+    /* ── CERTS ── */
+    .cert-list{list-style:none}
+    .cert-list li{font-size:.825rem;color:var(--muted);padding:.3rem 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.4rem}
+    .cert-list li::before{content:'✓';color:var(--blue);font-weight:700}
+    .cert-list li:last-child{border-bottom:none}
+
+    /* ── FOOTER ── */
+    footer{text-align:center;padding:1.25rem;background:var(--white);border-top:1px solid var(--border);font-size:.75rem;color:var(--muted)}
+    footer a{color:var(--blue);text-decoration:none}
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:680px){
+      .page{grid-template-columns:1fr}
+      .header-inner{flex-direction:column;align-items:flex-start;gap:1rem}
+      .sidebar{padding-top:0}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="avatar">RA</div>
+    <div class="header-text">
+      <h1>Rafath Ali Meer</h1>
+      <p class="role">Electrical and Computer Engineering Professional</p>
+      <ul class="contact-bar">
+        <li>✉ <a href="mailto:rmeer@csuchico.edu">rmeer@csuchico.edu</a></li>
+        <li>☏ +1 530-864-8764</li>
+        <li>◎ Fremont, CA</li>
+        <li><a href="https://www.linkedin.com/in/rafath-ali-meer-4260b128a" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/rmeer-commits" target="_blank" rel="noopener">GitHub ↗</a></li>
+        
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- ── MAIN COLUMN ── -->
+  <main>
+
+    
+    <blockquote class="summary">Results-driven electrical engineer with experience in operations, logistics, and project management, skilled in AutoCAD, Bluebeam Revu, and MS Excel, with a strong academic background in electrical and computer engineering.</blockquote>
+    
+
+    
+    <section>
+      <h2 class="sec-title">Experience</h2>
+      <div class="exp-list">
+        
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Operations &amp; Logistics Assistant</span>
+            <span class="exp-dates">Jan 2022 – Aug 2023</span>
+          </div>
+          <div class="exp-company">Exotic Granite Exports · Fremont, CA</div>
+          
+          <ul class="exp-bullets">
+            <li>Coordinated vendor procurement to meet operational needs, ensuring timely delivery of materials.</li><li>Managed transportation of granite blocks, optimizing logistics and reducing costs.</li><li>Monitored on-site labor activities, tracking daily progress and ensuring project timelines were met.</li><li>Maintained accurate documentation, providing operational updates to management and stakeholders.</li>
+          </ul>
+          
+        </div>
+        
+      </div>
+    </section>
+    
+
+  </main>
+
+  <!-- ── SIDEBAR ── -->
+  <aside class="sidebar">
+
+    
+    <section>
+      <h2 class="sec-title">Skills</h2>
+      
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Tools &amp; Software</div>
+          <div class="skill-tags">
+            <span class="skill-tag">AutoCAD</span><span class="skill-tag">Bluebeam Revu</span><span class="skill-tag">MS Excel</span><span class="skill-tag">MS Word</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Project Management Support</div>
+          <div class="skill-tags">
+            <span class="skill-tag">RFIs</span><span class="skill-tag">change orders</span><span class="skill-tag">submittals</span><span class="skill-tag">project documentation</span><span class="skill-tag">progress tracking</span><span class="skill-tag">reporting</span><span class="skill-tag">coordination support</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Drawings &amp; Specifications</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Bluebeam markups</span><span class="skill-tag">measurement takeoffs</span><span class="skill-tag">electrical drawing review</span><span class="skill-tag">SLDs</span><span class="skill-tag">lighting/power layouts</span><span class="skill-tag">panel schedules</span><span class="skill-tag">redlines</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Cost Control &amp; Budget Support</div>
+          <div class="skill-tags">
+            <span class="skill-tag">basic cost tracking</span><span class="skill-tag">material pricing</span><span class="skill-tag">change order logs</span><span class="skill-tag">budget awareness</span><span class="skill-tag">quantity takeoffs</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Procurement &amp; Logistics</div>
+          <div class="skill-tags">
+            <span class="skill-tag">vendor coordination</span><span class="skill-tag">material purchasing</span><span class="skill-tag">delivery scheduling</span><span class="skill-tag">transportation coordination</span><span class="skill-tag">inventory awareness</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Field &amp; Site Coordination</div>
+          <div class="skill-tags">
+            <span class="skill-tag">workforce monitoring</span><span class="skill-tag">daily progress tracking</span><span class="skill-tag">safety awareness</span><span class="skill-tag">communication with field teams</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Electrical Construction Fundamentals</div>
+          <div class="skill-tags">
+            <span class="skill-tag">load estimation</span><span class="skill-tag">NEC compliance</span><span class="skill-tag">SLD interpretation</span><span class="skill-tag">panel schedules</span><span class="skill-tag">grounding concepts</span><span class="skill-tag">cable &amp; breaker selection</span><span class="skill-tag">low-current basics</span>
+          </div>
+        </div>
+        
+        <div class="skill-group">
+          <div class="skill-group-label">Residential Electrical Wiring</div>
+          <div class="skill-tags">
+            <span class="skill-tag">receptacles</span><span class="skill-tag">switches</span><span class="skill-tag">lighting circuits</span><span class="skill-tag">GFCI/AFCI protection</span><span class="skill-tag">testing &amp; troubleshooting</span><span class="skill-tag">code-aware installation practices</span>
+          </div>
+        </div>
+        
+      
+    </section>
+    
+
+    
+    <section>
+      <h2 class="sec-title">Education</h2>
+      
+      <div class="edu-item">
+        <div class="edu-school">California State University, Chico</div>
+        <div class="edu-degree">MS in Electrical and Computer Engineering</div>
+        <div class="edu-meta">2024 – 2026 · GPA 3.8/4.0</div>
+        <div class="edu-meta">Dean’s List and Scholarship Recipient</div>
+      </div>
+      
+    </section>
+    
+
+    
+    <section>
+      <h2 class="sec-title">Certifications</h2>
+      <ul class="cert-list">
+        <li>Bluebeam for Engineers (Bluebeam University)</li><li>Bluebeam Revu Essentials (Bluebeam University)</li><li>Residential Electrical Fundamentals (Udemy)</li><li>Navigating the National Electrical Code (NEC) (Udemy)</li><li>Electrical Power &amp; Building Services Design (Udemy)</li>
+      </ul>
+    </section>
+    
+
+  </aside>
+
+</div>
+
+<footer>
+  Built with <a href="https://plasmacat420.github.io/pagedIn/" target="_blank" rel="noopener">PagedIn</a>
+</footer>
+
+</body>
+</html>
